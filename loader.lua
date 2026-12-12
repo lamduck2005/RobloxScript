@@ -37,6 +37,9 @@ local GAME_LIST = {
     { GameId = 10775182046, Display = "Throw a Seed",      File = "ThrowASeed.luau" },
     { GameId = 10195997258, Display = "Pull a Lucky Fish", File = "PullALuckyFish.luau" },
     { GameId = 10766972131, Display = "Throw Food For Animals", File = "ThrowFoodForAnimals.luau" },
+    { GameId = 9796898051, Display = "Drill to Earth's Core", Places = {
+        [74507545904779] = "DrillToEarthsCore.luau",
+    } },
 }
 
 local function getScriptFile(entry)
@@ -125,8 +128,11 @@ for _, g in ipairs(GAME_LIST) do
     end
 end
 if target then
-    runScript(getScriptFile(target))
-    return
+    local file = getScriptFile(target)
+    if file then
+        runScript(file)
+        return
+    end
 end
 
 local Players = game:GetService("Players")
