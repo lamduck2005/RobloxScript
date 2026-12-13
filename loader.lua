@@ -40,6 +40,7 @@ local GAME_LIST = {
     { GameId = 9796898051, Display = "Drill to Earth's Core", Places = {
         [74507545904779] = "DrillToEarthsCore.luau",
     } },
+    { GameId = 9290633310, Display = "Strike Back", File = "StrikeBack.luau" },
 }
 
 local function getScriptFile(entry)
